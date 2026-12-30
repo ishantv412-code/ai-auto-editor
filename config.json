@@ -1,0 +1,96 @@
+{
+  "_comment": "AI Auto Editor remote config — is file ko GitHub repo mein rakho. App khulte hi ise padhta hai. Feature false = toota feature turant band (same-time bug fix, bina naya APK). Naye stylePresets/captionTemplates app mein khud jud jate hain.",
+  "announcement": "",
+  "apkUrl": "",
+  "captionTemplates": [
+    "Mera Naya Video 🔥",
+    "Dekho Kya Banaya Hai 😍",
+    "Tagda Edit, Bilkul Free 🚀",
+    "Aaj Ka Special ❤️"
+  ],
+  "defaults": {
+    "captionSizeScale": 1.0,
+    "music": "AUTO_LATEST",
+    "musicVolumeScale": 1.0,
+    "songSource": "auto",
+    "style": "TRENDING"
+  },
+  "features": {
+    "autoCaptions": true,
+    "avatar": true,
+    "brollCards": true,
+    "captions": true,
+    "colour": true,
+    "face": true,
+    "highlights": true,
+    "song": true,
+    "sound": true,
+    "sticker": true,
+    "transitions": true,
+    "translate": true,
+    "zooms": true,
+    "sfx": true,
+    "photoVideo": true,
+    "postCaption": true,
+    "gif": true
+  },
+  "latestVersionCode": 15,
+  "latestVersionName": "15.0",
+  "stylePresets": [
+    {
+      "brightness": 0.03,
+      "contrast": 0.06,
+      "hue": -14,
+      "name": "🌇 Golden Hour",
+      "saturation": 16
+    },
+    {
+      "brightness": 0.01,
+      "contrast": 0.1,
+      "hue": 18,
+      "name": "🧊 Ice Blue",
+      "saturation": 6
+    },
+    {
+      "brightness": 0.04,
+      "contrast": 0.1,
+      "hue": 6,
+      "name": "🍬 Candy Pop",
+      "saturation": 28
+    },
+    {
+      "brightness": 0.02,
+      "contrast": 0.12,
+      "hue": -10,
+      "name": "🎞️ Old Film",
+      "saturation": -30
+    }
+  ],
+  "whisperModelUrl": "",
+  "photoTemplates": [
+    {
+      "name": "❤️ Lovely Couple",
+      "songStyle": "romantic"
+    },
+    {
+      "name": "🔥 Trending Reel",
+      "songStyle": "upbeat"
+    },
+    {
+      "name": "🎂 Birthday",
+      "songStyle": "upbeat"
+    },
+    {
+      "name": "💍 Wedding",
+      "songStyle": "wedding"
+    },
+    {
+      "name": "😎 Attitude",
+      "songStyle": "attitude"
+    },
+    {
+      "name": "🌅 Travel",
+      "songStyle": "chill"
+    }
+  ]
+}

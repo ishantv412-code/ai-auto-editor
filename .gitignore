@@ -1,0 +1,15 @@
+# APK files Releases mein attach karo, repo mein commit mat karo
+*.apk
+*.aab
+*.idsig
+
+# Signing key kabhi repo mein nahi!
+*.keystore
+*.jks
+keystore.properties
+
+# Local/build files
+.gradle/
+build/
+local.properties
+.DS_Store
